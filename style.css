@@ -1,0 +1,85 @@
+* {
+  margin: 0%;
+  padding: 0%;
+  font-family: "Merriweather", serif;
+}
+
+/* common style */
+.common-btn {
+  background-color: orange;
+  padding: 6px 10px;
+  border-radius: 11px;
+  font-weight: bold;
+  font-size: 22px;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+.outline-btn {
+  background-color: white;
+  padding: 6px 10px;
+  border-radius: 11px;
+  font-weight: bold;
+  font-size: 22px;
+  color: rgb(241, 138, 2);
+  border: 1px solid orange;
+  cursor: pointer;
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* header */
+nav {
+  display: flex;
+  justify-content: space-between;
+
+  padding: 12px 0;
+}
+ul {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  gap: 10px;
+  align-items: center;
+}
+
+ul a {
+  text-decoration: none;
+}
+.logo {
+  font-weight: bold;
+  font-size: 40px;
+}
+.logo-r {
+  color: orange;
+}
+
+/* Hero section Style */
+.hero-parent-root {
+  background-color: rgba(236, 226, 210, 0.87);
+}
+.hero-parent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.left h2 {
+  font-weight: bold;
+  font-size: 40px;
+  margin-bottom: 14px;
+}
+.hero-left-p1 {
+  font-size: 28px;
+  font-weight: 600;
+}
+.left-btn-parent {
+  margin-top: 15px;
+}
+/* about */
+
+.about-parent {
+}
